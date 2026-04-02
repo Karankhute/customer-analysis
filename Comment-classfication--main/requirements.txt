@@ -1,0 +1,9 @@
+nltk
+joblib
+matplotlib
+streamlit-extras
+plotly
+wordcloud
+textblob
+transformers
+torch
